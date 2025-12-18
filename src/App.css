@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+color-scheme: dark;
+}
+
+body {
+margin: 0;
+padding: 0;
+background-color: #020617; /* Matches slate-950 */
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar for a premium look */
+::-webkit-scrollbar {
+width: 8px;
+}
+
+::-webkit-scrollbar-track {
+background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+background: rgba(255, 255, 255, 0.1);
+border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+background: rgba(255, 255, 255, 0.2);
+}
+
+/* Base animations and utility classes */
+@layer components {
+.glass-card {
+@apply bg-white/[0.03] backdrop-blur-lg border border-white/10 shadow-2xl;
+}
+}
